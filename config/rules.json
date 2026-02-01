@@ -1,0 +1,8 @@
+{
+  "apiServerPort": 8080,
+  "apiServerHost": "0.0.0.0",
+  "requireApiKey": false,
+  "apiKeys": [],
+  "modelAliases": {},
+  "defaultTargetUrl": "https://example.com"
+}

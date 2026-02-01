@@ -1,0 +1,19 @@
+services:
+  proxyllm:
+    build: .
+    container_name: proxyllm
+    ports:
+      - "8000:8000"  # noVNC
+      - "8080:8080"  # API
+    volumes:
+      - proxyllm-data:/app/data
+      - proxyllm-logs:/app/logs
+      - ./config:/app/config
+    restart: unless-stopped
+    security_opt:
+      - seccomp:unconfined
+    shm_size: '2gb'
+
+volumes:
+  proxyllm-data:
+  proxyllm-logs:
